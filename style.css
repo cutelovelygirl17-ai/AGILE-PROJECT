@@ -1,0 +1,97 @@
+h1{
+
+    font-family: cursive, 'Pacifico';
+}
+
+body {
+
+    background:
+    linear-gradient(135deg, #FFDFEF, #EABDE6);
+
+    font-family:
+    cursive,
+    Arial,
+    sans-serif;
+}
+
+/* DARK MODE */
+
+.dark-mode {
+
+    background: #1f1f1f !important;
+
+    color: white;
+}
+
+/* HEADER */
+
+.main-title {
+
+    color: #a743ce;
+
+    font-weight: bold;
+}
+
+.subtitle {
+
+    color: #AA60C8;
+
+    opacity: 0.9;
+}
+
+/* CARD */
+
+.custom-card {
+
+    background-color: #EABDE6;
+
+    border: none;
+
+    border-radius: 18px;
+
+    box-shadow:
+    0px 6px 18px rgba(0,0,90,0.1);
+}
+
+/* BUTTON */
+
+.btn-custom {
+
+    background-color: #AA60C8;
+
+    color: white;
+}
+
+.btn-custom:hover {
+
+    background-color: #8e4aa8;
+
+    color: white;
+}
+
+/* TASK COMPLETED */
+
+.completed {
+
+    text-decoration: line-through;
+
+    opacity: 0.6;
+}
+
+/* PRAYER COMPLETED */
+
+.done {
+
+    background-color: #D69ADE !important;
+
+    color: white;
+}
+
+/* LIST */
+
+.list-group-item {
+
+    border-radius: 8px !important;
+
+    margin-bottom: 6px;
+}
